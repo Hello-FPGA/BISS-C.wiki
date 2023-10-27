@@ -1,9 +1,11 @@
 # BISS-C INTRODUCTION
 BISS (Bi-Synchronous Serial interface) is a type of serial communication protocol used in sensors and actuators for high-precision measurement and control applications. It is a synchronous protocol that uses a clock signal to synchronize the data transmission between the master and slave devices.
 The BISS protocol has two variants: BISS-C and BISS-B. BISS-C is a unidirectional protocol used for transmitting measurement data from the slave to the master device, while BISS-B is a bidirectional protocol used for both transmitting and receiving data.
+
 In BISS, the slave device sends a serial data stream to the master device, which includes position, velocity, or other measurement data. The master device sends a clock signal to the slave device, which uses it to synchronize the data transmission. BISS-B also includes an acknowledgment signal from the master device to the slave device to confirm that data has been received correctly.
+
 BISS has several advantages over other serial communication protocols, including high accuracy, low latency, and high noise immunity. However, it is a complex protocol and requires specialized hardware to implement. Our IP is a FPGA logic which can communicate well with the BISS-C sensors or actuators.
-1.1	DATA FORMAT AND TIMING
+## 1.1	DATA FORMAT AND TIMING
 BiSS C-mode (unidirectional) is a fast synchronous serial interface for acquiring position data from an encoder. It is a master-slave interface. The master controls the timing of position acquisition and the data transmission speed, and the encoder is the slave. 
 The interface consists of two unidirectional differential pairs of lines: 
 	“MA” transmits position acquisition requests and timing information (clock) from master to encoder 
